@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9497fe3b9383ee10081e7a5efaba10ab" label="Leave Bucket" max_length="40" name="x_1786816_lms_leave_bucket" type="collection">
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element label="Balance" max_length="40" name="balance" type="float"/>
+        <element choice="3" choice_field="leave_type" choice_table="x_1786816_lms_leave_request" default="cs" label="LeaveType" max_length="40" name="leavetype" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Casual Leave" sequence="0" value="cl"/>
+                <element inactive_on_update="false" label="Sick Leave" sequence="2" value="sl"/>
+                <element inactive_on_update="false" label="Work From Home" sequence="3" value="wfh"/>
+                <element inactive_on_update="false" label="Earned Leave" sequence="1" value="el"/>
+            </choice>
+        </element>
+        <element label="Taken" max_length="40" name="taken" type="float"/>
+        <element label="LastYearBalance" max_length="40" name="lastyearbalance" type="float"/>
+        <element label="Accrude" max_length="40" name="accrude" type="float"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+    </element>
+</database>

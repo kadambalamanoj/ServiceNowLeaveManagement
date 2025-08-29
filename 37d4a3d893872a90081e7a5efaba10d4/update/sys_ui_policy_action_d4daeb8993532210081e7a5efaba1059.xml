@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>enddate</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-10 05:57:12</sys_created_on>
+        <sys_id>d4daeb8993532210081e7a5efaba1059</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>enddate</sys_name>
+        <sys_package display_value="Leave Management System" source="x_1786816_lms">37d4a3d893872a90081e7a5efaba10d4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">37d4a3d893872a90081e7a5efaba10d4</sys_scope>
+        <sys_update_name>sys_ui_policy_action_d4daeb8993532210081e7a5efaba1059</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-10 05:57:12</sys_updated_on>
+        <table>x_1786816_lms_leave_request</table>
+        <ui_policy display_value="Hide EndDate for half day.">07b467c193532210081e7a5efaba10aa</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=d4daeb8993532210081e7a5efaba1059"/>
+</record_update>

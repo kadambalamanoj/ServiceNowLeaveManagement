@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f784d1209397a250081e7a5efaba10df" label="Leave Calculator " max_length="40" name="x_1786816_lms_leave_calculator" type="collection">
+        <element label="Leaves" max_length="40" name="leaves" type="float"/>
+        <element label="End Month" max_length="40" name="end_month" type="string"/>
+        <element choice="3" default="y" label="Leave Assignment" max_length="40" name="leave_assignment" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monthly" value="m"/>
+                <element inactive_on_update="false" label="Yearly" value="y"/>
+            </choice>
+        </element>
+        <element label="Country" max_length="32" name="country" reference="core_country" type="reference"/>
+        <element label="Starting Month" max_length="40" name="starting_month" type="string"/>
+        <element choice="3" choice_field="leave_type" choice_table="x_1786816_lms_leave_request" default="cl" label="Leave Type" max_length="40" name="leave_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Casual Leave" sequence="0" value="cl"/>
+                <element inactive_on_update="false" label="Sick Leave" sequence="2" value="sl"/>
+                <element inactive_on_update="false" label="Work From Home" sequence="3" value="wfh"/>
+                <element inactive_on_update="false" label="Earned Leave" sequence="1" value="el"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="country"/>
+        </index>
+    </element>
+</database>

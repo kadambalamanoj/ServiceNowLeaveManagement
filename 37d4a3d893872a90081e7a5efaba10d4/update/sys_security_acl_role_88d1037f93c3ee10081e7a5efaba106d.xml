@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 05:42:21</sys_created_on>
+        <sys_id>88d1037f93c3ee10081e7a5efaba106d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1786816_lms_leave_bucket.x_1786816_lms.leave_bucket_user</sys_name>
+        <sys_package display_value="Leave Management System" source="x_1786816_lms">37d4a3d893872a90081e7a5efaba10d4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">37d4a3d893872a90081e7a5efaba10d4</sys_scope>
+        <sys_security_acl display_value="x_1786816_lms_leave_bucket">04d1037f93c3ee10081e7a5efaba106a</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_88d1037f93c3ee10081e7a5efaba106d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 05:42:21</sys_updated_on>
+        <sys_user_role display_value="x_1786816_lms.leave_bucket_user" name="x_1786816_lms.leave_bucket_user">ebc10b3393c3ee10081e7a5efaba1074</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
